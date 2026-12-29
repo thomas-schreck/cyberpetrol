@@ -46,8 +46,6 @@ Vorher einstellen und testen:
 
 - [ ] LED-Streifen oder Lampen mit Netzteil, blendfrei
 - [ ] Sticker zum Verteilen
-- [ ] Aufsteller: wer wir sind, was wir machen, wie man uns erreicht
-- [ ] Bildschirm mit HDMI- und USB-C-Kabel für Demos
 
 Große Aufbauten vorher mit dem Assembly-Team abstimmen, sie werden baulich geprüft.
 
