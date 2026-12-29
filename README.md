@@ -53,13 +53,6 @@ Große Aufbauten vorher mit dem Assembly-Team abstimmen, sie werden baulich gepr
 
 - [ ] Müllbeutel, Küchenrolle, Reinigungstücher
 
-### Sicherheit und Gesundheit
-
-- [ ] Erste-Hilfe-Set
-- [ ] Ohrstöpsel, Masken, Desinfektionsmittel
-- [ ] Laptopschlösser oder abschließbare Kiste (keine Schließfächer in der Messe)
-- [ ] Bargeld, vieles geht nur bar
-
 ### Transport
 
 - [ ] Stapelbare Kisten mit Deckel, beschriftet mit „Cyberpetrol“ und Kontakt
