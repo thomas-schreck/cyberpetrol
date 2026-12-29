@@ -32,7 +32,6 @@ Steckerleisten nicht hintereinander stecken. Heizlüfter und Wasserkocher weglas
 - [ ] Netzwerkkabel für die Plätze: 10 × 2–3 m, 3 × 5 m
 - [ ] Zweiter kleiner Switch als Reserve
 - [ ] USB-C-Ethernet-Adapter, 2–3 Stück
-- [ ] Kabeltester, Crimpzange und RJ45-Stecker
 
 Vorher einstellen und testen:
 
