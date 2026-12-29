@@ -38,7 +38,6 @@ Vorher einstellen und testen:
 - [ ] Switch auf Werkseinstellung, Spanning Tree aus
 - [ ] Kein eigener DHCP-Server, keine IPv6 Router Advertisements ins Congress-Netz
 - [ ] Kein eigener WLAN-Access-Point
-- [ ] Geräte aktualisiert, Firewall an: Am Kabel gibt es eine öffentliche IP **ohne Filter**
 
 ### Tisch und Deko
 
