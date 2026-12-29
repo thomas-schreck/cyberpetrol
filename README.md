@@ -53,13 +53,6 @@ Große Aufbauten vorher mit dem Assembly-Team abstimmen, sie werden baulich gepr
 
 - [ ] Müllbeutel, Küchenrolle, Reinigungstücher
 
-### Transport
-
-- [ ] Stapelbare Kisten mit Deckel, beschriftet mit „Cyberpetrol“ und Kontakt
-- [ ] Sackkarre oder Klappwagen
-- [ ] Inhaltsliste pro Kiste
-- [ ] Alle Geräte und Netzteile beschriftet
-
 ## Zeitplan
 
 ### Ab September
@@ -109,7 +102,7 @@ Pakete nimmt die Messe nicht an.
 ### Abbau und danach
 
 - [ ] Abbauteam und Abholung vorher festlegen, Abbauzeiten beim Assembly-Team erfragen
-- [ ] Kisten anhand der Inhaltsliste packen
+- [ ] Alles einpacken
 - [ ] Klebereste und Müll entfernen, Platz sauber hinterlassen
 - [ ] Kosten abrechnen
 - [ ] Notieren, was gefehlt hat und was unnötig war, und diese Liste anpassen
