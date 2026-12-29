@@ -21,7 +21,6 @@ Ohne diese Dinge läuft der Tisch nicht:
 
 ### Strom
 
-- [ ] Kabeltrommel als Reserve (bei Last immer ganz abrollen)
 - [ ] USB-C-Ladegeräte mit mehreren Ports, 2 Stück
 - [ ] USB-C-Kabel, dazu ein paar Lightning und Micro-USB
 - [ ] Ersatznetzteil für den Switch
