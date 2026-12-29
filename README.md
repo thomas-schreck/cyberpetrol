@@ -45,8 +45,6 @@ Vorher einstellen und testen:
 ### Tisch und Deko
 
 - [ ] LED-Streifen oder Lampen mit Netzteil, blendfrei
-- [ ] Tischlampe zum Basteln
-- [ ] Tischdecke oder Unterlage
 - [ ] Sticker zum Verteilen
 - [ ] Aufsteller: wer wir sind, was wir machen, wie man uns erreicht
 - [ ] Bildschirm mit HDMI- und USB-C-Kabel für Demos
