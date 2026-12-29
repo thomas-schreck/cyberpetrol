@@ -33,7 +33,6 @@ Steckerleisten nicht hintereinander stecken. Heizlüfter und Wasserkocher weglas
 - [ ] Zweiter kleiner Switch als Reserve
 - [ ] USB-C-Ethernet-Adapter, 2–3 Stück
 - [ ] Kabeltester, Crimpzange und RJ45-Stecker
-- [ ] Optional: Firewall oder Router für Geräte, die nicht offen im Netz stehen dürfen
 
 Vorher einstellen und testen:
 
