@@ -65,39 +65,15 @@ Vorher einstellen und testen:
 
 ### Dezember
 
-- [ ] Packliste verteilen, Fehlendes kaufen
 - [ ] Strom und Netz einmal komplett zu Hause aufbauen
-- [ ] Hub und Mails regelmäßig prüfen, der Platz steht oft erst 1–2 Wochen vorher fest
-- [ ] Projekte und Sessions im Hub eintragen
-- [ ] DECT-Nummer für die Assembly registrieren
 - [ ] Anfahrt und Aufbauteam festlegen
-- [ ] Schichtplan: Wer ist wann am Tisch?
 
 ### Aufbau
 
-- [ ] Anlieferung per Fahrzeug (40C3: nur 25. und 26.12., 11–17 Uhr, ab 27.12. nicht mehr)
-- [ ] Helfer zum Ausladen einplanen, der Fahrer bleibt am Fahrzeug
-- [ ] Alles vorher einkaufen, an den Feiertagen sind Läden zu
 - [ ] Platz im Hub auf „arrived“ setzen
 - [ ] Erst Strom, dann Netz, dann Deko
-- [ ] Kabel abkleben, Fluchtwege frei halten
 
 Pakete nimmt die Messe nicht an.
-
-### Während des Congress
-
-- [ ] Nachts Wertsachen mitnehmen oder einschließen
-- [ ] Täglich kurz aufräumen, Müll weg
-- [ ] Fotos nur, wenn alle Abgebildeten zustimmen
-- [ ] Bei Spenden dranschreiben, wofür und an wen. Nur Kosten decken, kein Gewinn
-
-### Abbau und danach
-
-- [ ] Abbauteam und Abholung vorher festlegen, Abbauzeiten beim Assembly-Team erfragen
-- [ ] Alles einpacken
-- [ ] Klebereste und Müll entfernen, Platz sauber hinterlassen
-- [ ] Kosten abrechnen
-- [ ] Notieren, was gefehlt hat und was unnötig war, und diese Liste anpassen
 
 ## Kontakte (40C3)
 
