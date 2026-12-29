@@ -44,7 +44,6 @@ Vorher einstellen und testen:
 
 ### Tisch und Deko
 
-- [ ] Banner oder Fahne mit Logo (keine Flaggen von Ländern oder Regionen)
 - [ ] LED-Streifen oder Lampen mit Netzteil, blendfrei
 - [ ] Tischlampe zum Basteln
 - [ ] Tischdecke oder Unterlage
