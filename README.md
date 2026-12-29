@@ -44,8 +44,6 @@ Vorher einstellen und testen:
 - [ ] LED-Streifen oder Lampen mit Netzteil, blendfrei
 - [ ] Sticker zum Verteilen
 
-Große Aufbauten vorher mit dem Assembly-Team abstimmen, sie werden baulich geprüft.
-
 ### Sauberkeit
 
 - [ ] Müllbeutel, Küchenrolle, Reinigungstücher
