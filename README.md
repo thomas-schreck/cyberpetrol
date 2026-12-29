@@ -49,20 +49,8 @@ Vorher einstellen und testen:
 
 Große Aufbauten vorher mit dem Assembly-Team abstimmen, sie werden baulich geprüft.
 
-### Werkzeug und Befestigung
+### Sauberkeit
 
-- [ ] Schraubendreher- und Bitset, Zange, Seitenschneider
-- [ ] Multimeter
-- [ ] Kabelbinder und Klettbänder
-- [ ] Für Wände in der Halle nur das erlaubte Klebeband: Westex Verputzerband PVC quergerillt (EAN 4013307350620)
-- [ ] Schere, Cutter, Edding, Etiketten
-- [ ] Optional: Lötkolben mit Unterlage. Vorher mit dem Assembly-Team klären, die Rauchmelder sind empfindlich
-
-### Verpflegung und Komfort
-
-- [ ] Wasser, Mate, Snacks
-- [ ] Becher mit Namen
-- [ ] Sitzkissen
 - [ ] Müllbeutel, Küchenrolle, Reinigungstücher
 
 ### Sicherheit und Gesundheit
