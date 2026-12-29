@@ -53,9 +53,6 @@ Vorher einstellen und testen:
 ### Ab September
 
 - [ ] Wer ist dabei? Hauptkontakt und Vertretung festlegen
-- [ ] Was zeigen wir: Projekte, Workshops, Demos?
-- [ ] Tickets und Voucher (40C3: Anmeldung der Gruppen für Voucher bis 22.10.)
-- [ ] Unterkunft buchen
 
 ### Oktober und November
 
